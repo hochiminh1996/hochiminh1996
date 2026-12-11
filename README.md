@@ -25,7 +25,7 @@ Tenho interesse nas áreas de Engenharia de Dados (Data Engineering), Análise d
 <hr>
 <h3>Stack & Ferramentas</h3>
 <div align="center">
-  <img align="center" title="Excel" alt="Excel" height="55" width="55" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/microsoft-excel/default.svg">
+
   <img align="center" title="VS Code" alt="VS Code" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
   <img align="center" title="Git" alt="Git" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
   <img align="center" title="GitHub" alt="GitHub" height="55" width="55" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/github-light.svg">
@@ -35,7 +35,6 @@ Tenho interesse nas áreas de Engenharia de Dados (Data Engineering), Análise d
   <img align="center" title="JavaScript" alt="JavaScript" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
   <img align="center" title="PHP" alt="PHP" height="55" width="55" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/php/default.svg">
   <img align="center" title="MySQL" alt="MySQL" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" title="PostgreSQL" alt="PostgreSQL" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
   <img align="center" title="Python" alt="Python" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
 
   <img align="center" title="Linux" alt="Linux" height="55" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
