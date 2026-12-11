@@ -4,7 +4,7 @@
 
 Tenho experiência no setor financeiro, especialmente no segmento de Agronegócio do Banco Santander Brasil, onde atuei com análise, extração, processamento e tratamento de dados, além do desenvolvimento de controles, automações e soluções para apoiar processos de negócio.
 
-Ao longo da minha trajetória, trabalhei com tecnologias como SQL, Python, Databricks, Excel e VBA, participando também da construção e manutenção de jobs e pipelines de dados (ETL/ELT).
+Ao longo da minha trajetória, trabalhei com tecnologias como SQL, Python, Databricks, Java, PHP, Excel e VBA e etc; participando também da construção e manutenção de jobs e pipelines de dados (ETL/ELT).
 
 Tenho interesse nas áreas de Engenharia de Dados (Data Engineering), Análise de Dados (Data Analytics) e Ciência de Dados (Data Science), com foco em qualidade, confiabilidade e utilização estratégica das informações.
 </div>
